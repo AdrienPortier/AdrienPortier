@@ -30,3 +30,9 @@ Probability · Actuarial Science · Stochastic Finance — **10 preprints**
 | :-: | :--- | :--- |
 | 5 | [**Nonexistence of Closed-Form Densities for Stable Distributions beyond the Gaussian, Cauchy, and Lévy Cases**](https://github.com/AdrienPortier/stable-densities-definability)<br>No other stable density is definable in ℝ<sub>an,exp</sub>; classification of stable densities and CDFs satisfying an algebraic differential equation. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.09826v1)<br>[SSRN](https://ssrn.com/abstract=7883118)&nbsp;(pending) |
 | 1 | [**Chvátal's Problem for the Markov–Pólya Distribution: Hypergeometric and Beta-Binomial Cases**](https://github.com/AdrienPortier/chvatal-markov-polya)<br>Unimodality, localization of the integer mean minimizing P(*X*<sub>*m*</sub> ≤ *m*), and exact hypergeometric minimizer at fixed sampling fraction. | 23&nbsp;Dec&nbsp;2026<br>[alphaXiv](https://www.alphaxiv.org/abs/2612.chvatal-markov-polya-distribution) · [Hexagon](https://hexagonmath.org/2612.08884v1)<br>[DOI](https://doi.org/10.83249/jv5s-6s42)<br>[SSRN](https://ssrn.com/abstract=7883059)&nbsp;(pending) |
+
+---
+
+## Exploratory Notes
+
+- [**Functional Methods in Stochastic Calculus**](https://github.com/AdrienPortier/functional-methods-stochastic-calculus) · <code>3 volumes · rough draft</code><br>Informal attempt at a unified functional formalization of stochastic calculus (stochastic sewing, increment functional Λ, weighted operators ℒ<sup>*M*</sup>, transform/resolvent methods, and Voiculescu–Stieltjes free calculus). Put together quickly as a personal experiment — not intended as a rigorous or peer-reviewed reference.
