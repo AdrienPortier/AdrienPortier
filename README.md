@@ -35,4 +35,4 @@ Probability · Actuarial Science · Stochastic Finance — **10 preprints**
 
 ## Exploratory Notes
 
-- [**Functional Methods in Stochastic Calculus**](https://github.com/AdrienPortier/functional-methods-stochastic-calculus) · <code>3 volumes · rough draft</code><br>Informal attempt at a unified functional formalization of stochastic calculus (stochastic sewing, increment functional Λ, weighted operators ℒ<sup>*M*</sup>, transform/resolvent methods, and Voiculescu–Stieltjes free calculus). Put together quickly as a personal experiment — not intended as a rigorous or peer-reviewed reference.
+- [**Functional Methods in Stochastic Calculus**](https://github.com/AdrienPortier/functional-methods-stochastic-calculus) · <code>3 volumes · working notes</code><br>An exploratory attempt at a unified functional formalization of stochastic calculus (stochastic sewing, increment functional Λ, weighted operators ℒ<sup>*M*</sup>, transform/resolvent methods, and Voiculescu–Stieltjes free calculus), shared as open working notes.
