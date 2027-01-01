@@ -1,38 +1,48 @@
-## Publications
+# Adrien Portier
 
-Probability · Actuarial Science · Stochastic Finance — **10 preprints**
+Master's student in Actuarial Science at UCLouvain, Belgium · [ORCID 0009-0008-5975-0419](https://orcid.org/0009-0008-5975-0419)
 
-**Themes:** [Gaussian Processes & Extremes](#gaussian-processes--extremes) (5) · [Stochastic Finance & Option Pricing](#stochastic-finance--option-pricing) (3) · [Probability Distributions](#probability-distributions) (2)
+I am interested in probability, actuarial science and quantitative finance.
 
----
+## Papers written with extensive help from AI
 
-### Gaussian Processes & Extremes
+The papers below are preprints written with extensive help from AI tools, mainly Claude. The AI did a large part of the proofs, the programs and the writing. I directed the work and I am responsible for its content. None of the papers has been peer reviewed. Each repository says which tools were used and whether I have checked all of the paper or only some parts.
 
-| # | Paper | Preprint |
-| :-: | :--- | :--- |
-| 10 | [**The Expected Maximum of Gaussian Variables by Multiple Polylogarithms**](https://github.com/AdrienPortier/gaussian-maximum-polylogarithms)<br>Multiple-polylogarithm formulas (explicit Li<sub>2</sub> at *n* = 6, 7), a single contour handling endpoint poles, elliptical transfer, and a matching monodromy weight lower bound. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.10392)<br>[SSRN](https://ssrn.com/abstract=7883123)&nbsp;(pending) |
-| 9 | [**Nonexistence of Closed-Form Formulas for Pickands and Piterbarg Constants**](https://github.com/AdrienPortier/pickands-nonexistence) · <code>Pickands 4/4</code><br>Class-wide nonexistence across differential-algebraic (D-finite, ADE, ℰ, 𝒟𝒜) and o-minimal (ℝ<sub>an,exp</sub>, ℝ<sub>an*,exp</sub>) hierarchies. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.09844v1)<br>[SSRN](https://ssrn.com/abstract=7883140)&nbsp;(pending) |
-| 8 | [**Exact Small-α Asymptotics and Freezing Transitions for Pickands and Piterbarg Constants**](https://github.com/AdrienPortier/pickands-small-alpha-asymptotics) · <code>Pickands 3/4</code><br>Rough-limit asymptotics as *α* ↓ 0, freezing transitions, discrete-monitoring crossover, and fractional Brownian suprema. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.09840v1)<br>[SSRN](https://ssrn.com/abstract=7883122)&nbsp;(pending) |
-| 7 | [**Explicit Non-Asymptotic Two-Sided Bounds for Pickands' Constants**](https://github.com/AdrienPortier/pickands-explicit-bounds) · <code>Pickands 2/4</code><br>Certified interval-arithmetic bounds for ℋ<sub>*α*</sub> proving ℋ<sub>*α*</sub> > 1/Γ(1/*α*) for every *α* ∈ [1.76, 2[. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.09837v1)<br>[SSRN](https://ssrn.com/abstract=7883139)&nbsp;(pending) |
-| 6 | [**Exact Logarithmic Asymptotics of Pickands and Piterbarg Constants as α ↑ 2**](https://github.com/AdrienPortier/pickands-logarithmic-asymptotics) · <code>Pickands 1/4</code><br>Expansion up to order 2 − *α* for continuous, discrete, and finite-horizon Pickands and Piterbarg constants; infinite left slope at *α* = 2. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.09830v1)<br>[SSRN](https://ssrn.com/abstract=7883138)&nbsp;(pending) |
+If you find an error, please open an issue in the repository of the paper.
 
-### Stochastic Finance & Option Pricing
+### Option pricing and volatility models
 
-| # | Paper | Preprint |
-| :-: | :--- | :--- |
-| 4 | [**Explicit Two-Sided Bounds and an Integral Formula for Black–Scholes Implied Volatility and the GIG Median**](https://github.com/AdrienPortier/implied-volatility-gig-bounds)<br>Certified cubically convergent two-sided bounds and an exact bounded-circle contour integral formula for implied volatility and the GIG median. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.09819v1)<br>[SSRN](https://ssrn.com/abstract=7883098)&nbsp;(pending) |
-| 3 | [**No Closed-Form Formula for Black–Scholes Spread and Basket Options**](https://github.com/AdrienPortier/spread-basket-options-nonexistence)<br>Lognormal scale mixtures satisfy no algebraic differential equation; nondegenerate spread and basket options on two or more assets have no closed form. | 25&nbsp;Dec&nbsp;2026<br>[alphaXiv](https://www.alphaxiv.org/abs/2612.lognormal-mixtures-spread-basket-options) · [Hexagon](https://hexagonmath.org/2612.08918v1)<br>[DOI](https://doi.org/10.83249/859j-2v69)<br>[SSRN](https://ssrn.com/abstract=7883088)&nbsp;(pending) |
-| 2 | [**No Explicit Formula for Black–Scholes Implied Volatility or Generalized Inverse Gaussian Quantiles**](https://github.com/AdrienPortier/implied-volatility-gig-nonexistence)<br>Nonexistence of closed-form implied volatility away from the money and GIG medians (*p* ≠ 0); classification of densities *x*<sup>*p*−1</sup>*e*<sup>*S*(*x*)</sup> with explicit quantiles. | 25&nbsp;Dec&nbsp;2026<br>[alphaXiv](https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles) · [Hexagon](https://hexagonmath.org/2612.08905v1)<br>[DOI](https://doi.org/10.83249/1pzr-hz37)<br>[SSRN](https://ssrn.com/abstract=7883084)&nbsp;(pending) |
+| Paper | Date | Read |
+| :--- | :--- | :--- |
+| [**Uniqueness in Law for Calibrated Local-Stochastic Volatility Models**](https://github.com/AdrienPortier/lsv-uniqueness-in-law)<br>The calibrated model is unique in law if the volatility is bounded and is updated at fixed dates, or is deterministic during a first period, under the conditions of the paper. | 2027&#8209;01&#8209;01 | [PDF](https://github.com/AdrienPortier/lsv-uniqueness-in-law/blob/main/paper/lsv-uniqueness-in-law.pdf)<br>[Hexagon](https://hexagonmath.org/2701.00240v1)<br>[Zenodo](https://doi.org/10.5281/zenodo.25858559) |
+| [**Convergence of the Particle Method for Calibrated Local-Stochastic Volatility Models**](https://github.com/AdrienPortier/lsv-particle-convergence)<br>A version of the particle method used in banks converges to the set of calibrated models, under the conditions of the paper. No rate of convergence is given. | 2027&#8209;01&#8209;01 | [PDF](https://github.com/AdrienPortier/lsv-particle-convergence/blob/main/paper/lsv-particle-convergence.pdf)<br>[Hexagon](https://hexagonmath.org/2701.00245v1)<br>[Zenodo](https://doi.org/10.5281/zenodo.25858454) |
+| [**Exact Calibration of Local-Stochastic Volatility Models for Every Correlation ρ ∈ [−1, 1]**](https://github.com/AdrienPortier/exponential-clock-lsv-calibration)<br>The same scheme with random time steps, which allows every correlation. | 2026&#8209;12&#8209;31 | [PDF](https://github.com/AdrienPortier/exponential-clock-lsv-calibration/blob/main/paper/exponential-clock-lsv.pdf)<br>[Hexagon](https://hexagonmath.org/2612.13564v1)<br>[Zenodo](https://doi.org/10.5281/zenodo.25849085) |
+| [**Constructive Existence of Calibrated Local-Stochastic Volatility Models**](https://github.com/AdrienPortier/constructive-existence-of-calibrated-local-stochastic-volatility-models)<br>A scheme that matches a grid of call prices for every number of paths. Its limits are calibrated models if \|*ρ*\| ≤ 0.98, under the conditions of the paper. | 2026&#8209;12&#8209;31 | [PDF](https://github.com/AdrienPortier/constructive-existence-of-calibrated-local-stochastic-volatility-models/blob/main/paper/constructive-existence-of-calibrated-local-stochastic-volatility-models.pdf)<br>[Hexagon](https://hexagonmath.org/2612.13526v1)<br>[Zenodo](https://doi.org/10.5281/zenodo.25846192) |
+| [**Explicit Two-Sided Bounds and an Integral Formula for the Black–Scholes Implied Volatility and the Generalized Inverse Gaussian Median**](https://github.com/AdrienPortier/implied-volatility-gig-bounds)<br>Lower and upper bounds that converge cubically for implied volatility, and an integral formula for the generalized inverse Gaussian median. | 2026&#8209;12&#8209;28 | [PDF](https://github.com/AdrienPortier/implied-volatility-gig-bounds/blob/main/paper/implied-volatility-gig-bounds.pdf)<br>[Hexagon](https://hexagonmath.org/2612.09819v1) |
+| [**No Closed-Form Formula for Black–Scholes Spread and Basket Options**](https://github.com/AdrienPortier/spread-basket-options-nonexistence)<br>Prices of spread and basket options with nonzero strike satisfy no algebraic differential equation, so they have no closed-form formula. | 2026&#8209;12&#8209;25 | [PDF](https://github.com/AdrienPortier/spread-basket-options-nonexistence/blob/main/paper/spread-basket-options-nonexistence.pdf)<br>[Hexagon](https://hexagonmath.org/2612.08918v1)<br>[alphaXiv](https://doi.org/10.83249/859j-2v69) |
+| [**No Explicit Formula for Black–Scholes Implied Volatility or Generalized Inverse Gaussian Quantiles**](https://github.com/AdrienPortier/implied-volatility-gig-nonexistence)<br>Implied volatility has no explicit formula away from the money, in a broad and precise sense. The same holds for the median of the generalized inverse Gaussian distribution. | 2026&#8209;12&#8209;25 | [PDF](https://github.com/AdrienPortier/implied-volatility-gig-nonexistence/blob/main/paper/black-scholes-implied-volatility-gig-median.pdf)<br>[Hexagon](https://hexagonmath.org/2612.08905v1)<br>[alphaXiv](https://doi.org/10.83249/1pzr-hz37) |
 
-### Probability Distributions
+### Gaussian processes and extremes
 
-| # | Paper | Preprint |
-| :-: | :--- | :--- |
-| 5 | [**Nonexistence of Closed-Form Densities for Stable Distributions beyond the Gaussian, Cauchy, and Lévy Cases**](https://github.com/AdrienPortier/stable-densities-definability)<br>No other stable density is definable in ℝ<sub>an,exp</sub>; classification of stable densities and CDFs satisfying an algebraic differential equation. | 28&nbsp;Dec&nbsp;2026<br>[Hexagon](https://hexagonmath.org/2612.09826v1)<br>[SSRN](https://ssrn.com/abstract=7883118)&nbsp;(pending) |
-| 1 | [**Chvátal's Problem for the Markov–Pólya Distribution: Hypergeometric and Beta-Binomial Cases**](https://github.com/AdrienPortier/chvatal-markov-polya)<br>Unimodality, localization of the integer mean minimizing P(*X*<sub>*m*</sub> ≤ *m*), and exact hypergeometric minimizer at fixed sampling fraction. | 23&nbsp;Dec&nbsp;2026<br>[alphaXiv](https://www.alphaxiv.org/abs/2612.chvatal-markov-polya-distribution) · [Hexagon](https://hexagonmath.org/2612.08884v1)<br>[DOI](https://doi.org/10.83249/jv5s-6s42)<br>[SSRN](https://ssrn.com/abstract=7883059)&nbsp;(pending) |
+| Paper | Date | Read |
+| :--- | :--- | :--- |
+| [**The Expected Maximum of Gaussian Variables by Multiple Polylogarithms**](https://github.com/AdrienPortier/gaussian-maximum-polylogarithms)<br>Explicit formulas for the expected maximum of Gaussian variables, with dilogarithms for six and seven independent variables. | 2026&#8209;12&#8209;28 | [PDF](https://github.com/AdrienPortier/gaussian-maximum-polylogarithms/blob/main/paper/gaussian-maximum-polylogarithms.pdf)<br>[Hexagon](https://hexagonmath.org/2612.10392v1) |
+| [**Nonexistence of Closed-Form Formulas for Pickands and Piterbarg Constants**](https://github.com/AdrienPortier/pickands-nonexistence)<br>The discrete constants, as functions of the mesh, have no closed-form formula in several precise classes. | 2026&#8209;12&#8209;28 | [PDF](https://github.com/AdrienPortier/pickands-nonexistence/blob/main/paper/pickands-nonexistence.pdf)<br>[Hexagon](https://hexagonmath.org/2612.09844v1) |
+| [**Exact Small-α Asymptotics and Freezing Transitions for Pickands and Piterbarg Constants**](https://github.com/AdrienPortier/pickands-small-alpha-asymptotics)<br>Logarithmic growth of the constants when *α* tends to 0, where only bounds were known. | 2026&#8209;12&#8209;28 | [PDF](https://github.com/AdrienPortier/pickands-small-alpha-asymptotics/blob/main/paper/pickands-small-alpha-asymptotics.pdf)<br>[Hexagon](https://hexagonmath.org/2612.09840v1) |
+| [**Explicit Non-Asymptotic Two-Sided Bounds for Pickands' Constants via Gaussian Comparison, Parabolic Airy Suprema, and Hunter–Worsley Inequalities**](https://github.com/AdrienPortier/pickands-explicit-bounds)<br>Explicit lower and upper bounds for index *α* between 1 and 2, with numerical values enclosed by interval arithmetic. | 2026&#8209;12&#8209;28 | [PDF](https://github.com/AdrienPortier/pickands-explicit-bounds/blob/main/paper/pickands-explicit-bounds.pdf)<br>[Hexagon](https://hexagonmath.org/2612.09837v1) |
+| [**Exact Logarithmic Asymptotics of Pickands and Piterbarg Constants as α ↑ 2**](https://github.com/AdrienPortier/pickands-logarithmic-asymptotics)<br>Expansion of the constants when *α* tends to 2. The formula 1/Γ(1/*α*) once conjectured for the Pickands constant fails near *α* = 2. | 2026&#8209;12&#8209;28 | [PDF](https://github.com/AdrienPortier/pickands-logarithmic-asymptotics/blob/main/paper/pickands-logarithmic-asymptotics.pdf)<br>[Hexagon](https://hexagonmath.org/2612.09830v1) |
 
----
+### Probability distributions
 
-## Exploratory Notes
+| Paper | Date | Read |
+| :--- | :--- | :--- |
+| [**Nonexistence of Closed-Form Densities for Stable Distributions beyond the Gaussian, Cauchy, and Lévy Cases**](https://github.com/AdrienPortier/stable-densities-definability)<br>Apart from the Gaussian, Cauchy and Lévy cases, no stable density has a closed form, in two precise senses. | 2026&#8209;12&#8209;28 | [PDF](https://github.com/AdrienPortier/stable-densities-definability/blob/main/paper/stable-densities-definability.pdf)<br>[Hexagon](https://hexagonmath.org/2612.09826v1) |
+| [**Chvátal's Problem for the Markov–Pólya Distribution: Hypergeometric and Beta-Binomial Cases**](https://github.com/AdrienPortier/chvatal-markov-polya)<br>Which integer mean minimizes the probability that a hypergeometric or beta-binomial variable is at most its mean. | 2026&#8209;12&#8209;23 | [PDF](https://github.com/AdrienPortier/chvatal-markov-polya/blob/main/paper/chvatal-markov-polya.pdf)<br>[Hexagon](https://hexagonmath.org/2612.08884v1)<br>[alphaXiv](https://doi.org/10.83249/jv5s-6s42) |
 
-- [**Functional Methods in Stochastic Calculus**](https://github.com/AdrienPortier/functional-methods-stochastic-calculus) · <code>3 volumes · working notes</code><br>An exploratory attempt at a unified functional formalization of stochastic calculus (stochastic sewing, increment functional Λ, weighted operators ℒ<sup>*M*</sup>, transform/resolvent methods, and Voiculescu–Stieltjes free calculus), shared as open working notes.
+## Working notes
+
+[**Functional Methods in Stochastic Calculus**](https://github.com/AdrienPortier/functional-methods-stochastic-calculus) is a set of exploratory notes in three volumes, mostly on known results.
+
+## License
+
+The papers are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code in the repositories of the papers is under the Apache License 2.0.
