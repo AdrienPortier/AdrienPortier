@@ -56,8 +56,8 @@ Each repository on GitHub has the PDF, the LaTeX source, the figures and the pro
 
 | No. | Paper (repository) | Hexagon | Zenodo | alphaXiv | Checked by me |
 | :---: | :--- | :--- | :--- | :---: | :--- |
-| 17 | [Directed polymers and KPZ](https://github.com/AdrienPortier/directed-polymers-fluctuations) | 2701.00754, under moderation | [25870610](https://doi.org/10.5281/zenodo.25870610) | – | not yet |
-| 16 | [Worst-case Value-at-Risk](https://github.com/AdrienPortier/worst-case-var-large-portfolios) | 2701.00750, under moderation | [25870576](https://doi.org/10.5281/zenodo.25870576) | – | all parts |
+| 17 | [Directed polymers and KPZ](https://github.com/AdrienPortier/directed-polymers-fluctuations) | [2701.00754](https://hexagonmath.org/2701.00754v1) | [25870610](https://doi.org/10.5281/zenodo.25870610) | – | not yet |
+| 16 | [Worst-case Value-at-Risk](https://github.com/AdrienPortier/worst-case-var-large-portfolios) | [2701.00750](https://hexagonmath.org/2701.00750v1) | [25870576](https://doi.org/10.5281/zenodo.25870576) | – | all parts |
 | 15 | [Human lifespan limits](https://github.com/AdrienPortier/lifespan-limits) | [2701.00749](https://hexagonmath.org/2701.00749v1) | [25870538](https://doi.org/10.5281/zenodo.25870538) | – | all parts |
 | 14 | [LSV models, particle method](https://github.com/AdrienPortier/lsv-particle-convergence) | [2701.00245](https://hexagonmath.org/2701.00245v1) | [25858454](https://doi.org/10.5281/zenodo.25858454) | – | some parts |
 | 13 | [LSV models, uniqueness in law](https://github.com/AdrienPortier/lsv-uniqueness-in-law) | [2701.00240](https://hexagonmath.org/2701.00240v1) | [25858559](https://doi.org/10.5281/zenodo.25858559) | – | some parts |
